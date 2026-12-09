@@ -136,10 +136,11 @@ void PendSV_Handler(void)
   * @param  None
   * @retval None
   */
-void SysTick_Handler(void)
+/* SysTick_Handler is implemented in User\lll\delay.c, keep it commented here */
+/* void SysTick_Handler(void)
 {
 
-}
+} */
 
 
 /******************************************************************************/
