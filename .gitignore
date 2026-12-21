@@ -33,3 +33,8 @@ JLink Regs CM3.txt
 *.swp
 Thumbs.db
 .DS_Store
+
+# 任意层级的 Keil 输出目录与分散文件
+**/Output/*
+**/Listing/*
+*.sct
